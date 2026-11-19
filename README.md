@@ -32,9 +32,8 @@ Multi-VM Active Directory environment with centralized logging and endpoint tele
 ---
 
 ## Certifications
- 
+
+![GIAC GCFA](https://img.shields.io/badge/GIAC-GCFA-4B0082?style=flat)
 ![HTB CDSA](https://img.shields.io/badge/HTB-CDSA-9FEF00?style=flat&logo=hackthebox&logoColor=black)
 ![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-C8202F?style=flat)
 ![AZ-900](https://img.shields.io/badge/Microsoft-AZ--900-0078D4?style=flat)
- 
-**In progress:** GIAC Certified Forensic Analyst (GCFA, SANS FOR508)
