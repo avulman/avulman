@@ -1,4 +1,4 @@
-<img width="3200" height="800" alt="AntonBanner" src="https://github.com/user-attachments/assets/702f0b31-f885-4fff-8ba7-5856d96d3baf" />
+<img width="3200" height="800" alt="AntonBanner" src="./assets/AntonBanner.png" />
 
 # Hi, I'm Anton! 👋
 ### Security Analyst focused on Security Automation, AI Security, and Security Operations.
